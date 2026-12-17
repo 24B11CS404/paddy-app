@@ -88,7 +88,7 @@ use_camera = st.toggle("Use camera")
 if use_camera:
     file = st.camera_input("Take a leaf photo")
 else:
-    file = st.file_uploader("Upload a leaf photo", type=["jpg", "jpeg", "png"])
+        file = st.file_uploader("Upload a leaf photo", type=["jpg", "jpeg", "png", "webp"])
 
 if file:
     image = ImageOps.exif_transpose(Image.open(file)).convert("RGB")
